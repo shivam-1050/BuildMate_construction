@@ -166,3 +166,11 @@ B.Tech – Computer Science & Engineering(AI&ML)
 ## 📌 Note
 
 BuildMate is currently a **frontend demonstration project**. The contact form and business information are designed for UI demonstration and do not currently include backend processing.
+
+# BuildZone - Construction Materials Website
+
+A responsive website for showcasing construction materials.
+
+## Live Demo
+
+[Click here to visit BuildZone](https://buildzone-materials.netlify.app)
